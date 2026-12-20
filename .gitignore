@@ -1,0 +1,26 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco de dados SQLite local e arquivos WAL/SHM
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Artefatos de modelo gerados localmente (gerados no build ou via train.py)
+*.joblib
+*.pkl
+
+# Sistema e IDE
+.env
+.DS_Store
+Thumbs.db
+.vscode/
